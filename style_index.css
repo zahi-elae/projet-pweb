@@ -273,7 +273,45 @@ td a:focus-visible {
   color: var(--beige);
   outline: none;
 }
+/* ---------- Cartes visuelles ---------- */
+.visuels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
 
+.visuel {
+  flex: 1;
+  min-width: 240px;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  color: var(--beige);
+  text-decoration: none;
+  border-radius: 6px;
+  background-image: linear-gradient(to top, rgba(15, 26, 49, 0.9), rgba(15, 26, 49, 0.1)), var(--photo);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.visuel:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(21, 35, 63, 0.25);
+}
+
+.visuel h3 {
+  font-family: var(--titres);
+  font-size: 26px;
+}
+
+.visuel span {
+  margin-top: 10px;
+  font-weight: 700;
+  color: var(--laiton);
+}
 /* ---------- Pied de page ---------- */
 footer {
   display: flex;
